@@ -1,0 +1,5 @@
+rules:
+  - subject: "*"
+    env: "*"
+    allow: ["health", "bench", "load", "slo", "trace", "k8s", "policy", "plugin", "chaos"]
+    deny: []

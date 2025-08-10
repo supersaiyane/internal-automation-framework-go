@@ -1,0 +1,15 @@
+telemetry:
+  otlp_endpoint: ""
+  prometheus:
+    enabled: true
+    port: 9095
+slo:
+  target_success_rate: 0.99
+
+policies:
+  - action: allow
+    command: "help"
+  - action: allow
+    command: "menu"
+  - action: allow
+    command: "k8s*"
